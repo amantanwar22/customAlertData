@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Data Alert</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #111;
+            color: white;
+            padding: 20px;
+        }
+
+        #dataAlertBox {
+            display: none;
+            width: 60%;
+            max-width: 700px;
+            background: #222;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #00e676;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 9999;
+        }
+
+        .dataAlertCloseBtn {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            cursor: pointer;
+            font-size: 22px;
+            color: #bbb;
+        }
+
+        .dataAlertCloseBtn:hover {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Data Alert</h2>
+<button id="testDataAlertBtn">Open Data Alert</button>
+
+<div id="dataAlertBox">
+    <span class="dataAlertCloseBtn">×</span>
+    <div id="dataAlertContent"></div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script src="./app.js"></script>
+
+</body>
+</html>
+
+
+
